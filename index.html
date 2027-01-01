@@ -22,4 +22,11 @@ small{letter-spacing:.25em;text-transform:uppercase;color:#e3be7e}footer{padding
 <section><small>Diagnóstico gratuito · 15 minutos</small><h2>Descubra onde sua empresa está perdendo clientes</h2><p><a class="cta" href="estimate.html">Preencher diagnóstico</a> <a class="cta" href="https://wa.me/12138680592">WhatsApp +1 (213) 868-0592</a></p></section>
 <footer>Doutora Branding · Matriz no Brasil · Atendimento online para os Estados Unidos</footer>
 <script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});document.querySelectorAll('section').forEach(s=>io.observe(s));</script>
+
+<style>
+body::before{content:"";position:fixed;right:-120px;top:12%;width:520px;height:520px;background:url('simbolo-transparente.png') center/contain no-repeat;opacity:.10;pointer-events:none;animation:float 9s ease-in-out infinite alternate;z-index:0}
+header,main,section,footer,.hero{position:relative;z-index:1}
+h1,h2{text-shadow:0 6px 30px rgba(227,190,126,.25)}
+@keyframes float{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(36px) rotate(2deg)}}
+</style>
 </html>
